@@ -8,7 +8,7 @@
 		"menu-actions": {
 			"actualizar": "uwsm app -- kitty --hold sh -c 'sudo pacman -Syu'",
 			"fastfetch": "uwsm app -- kitty --hold sh -c 'fastfetch'",
-			"expulsar": "udiskie-umount -a",
+			"expulsar": "uwsm app -- udiskie-umount -a",
 			"clipboard": "uwsm app -- kitty --class clipboard $HOME/.config/sh/system/clipboard.sh",
 			"stocks": "uwsm app -- firefox https://finance.yahoo.com/quote/SPCX/",
 			"wallpapers": "cd $HOME/.config/sh/wallpapers/ && ./basic.sh",
