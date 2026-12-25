@@ -1,0 +1,14 @@
+{
+
+"wlr/taskbar": {
+	"format": "{icon}",
+	"all-outputs": false,
+	"truncate": true,
+	"icon-size": 22,
+	"tooltip": false,
+	"tooltip-format": "{title}",
+	"on-click": "activate",
+	"on-click-right": "close"
+}
+
+}

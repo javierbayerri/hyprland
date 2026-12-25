@@ -1,0 +1,32 @@
+{
+
+	"modules-left": [
+		"hyprland/workspaces",
+		"custom/programas",
+		"custom/archivos",
+		"wlr/taskbar"
+	],
+
+	"modules-center": [
+		"clock"
+	],
+
+	"modules-right": [
+		"custom/menu",
+		"group/sistema",
+		"pulseaudio",
+		"custom/power"
+	],
+
+	"group/sistema":{
+		"orientation":"horizontal",
+		"modules":[
+			"cpu",
+			"memory",
+			"custom/cputemp",
+			"custom/disk"
+		]
+	}
+
+}
+

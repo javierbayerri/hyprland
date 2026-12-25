@@ -1,0 +1,19 @@
+{
+
+"pulseaudio": {
+		"tooltip":false,
+		// "scroll-step": 1, // %, can be a float
+		"format": " {volume}% {icon} {format_source}",
+		"format-muted":  " 0%  ",
+		"format-source": "",
+		"format-source-muted": "{volume}% ",
+		"format-icons": {
+			"default": ["", "", ""]
+		},
+	//	"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+		"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+		"min-length": 10,
+		"max-length": 10
+}
+
+}

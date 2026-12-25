@@ -1,0 +1,41 @@
+{
+
+	"cpu": {
+		"format": " {usage}%  ",
+		"interval": 10,
+		"tooltip":false,
+		"min-length": 8,
+		"max-length": 8,
+		"on-click": "uwsm app -- kitty btop"
+	},
+
+	"memory": {
+		"format": " {}%  ",
+		"interval": 30,
+		"tooltip": false,
+		"min-length": 8,
+		"max-length": 8,
+		"on-click": "uwsm app -- kitty htop"	
+	},
+
+	"custom/cputemp": {
+		"exec": "~/.config/sh/system/cputemp.sh",
+		"interval": 2,
+		"format": " {}  ",
+		"tooltip": false,
+		"on-click": "uwsm app -- kitty --hold sh -c 'sensors'"
+	},
+
+	"custom/disk": {
+		"exec": "~/.config/sh/system/disk.sh",
+		"return-type": "json",
+		"interval": 30,
+		"format": " {}  ",
+		"tooltip": false,
+		"min-length": 13,
+		"max-length": 13,
+		"on-click": "uwsm app -- kitty --hold sh -c 'df -h'"
+	}
+
+}
+
