@@ -10,7 +10,7 @@
 		"format-icons": {
 			"default": ["", "", ""]
 		},
-	//	"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+
 		"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
 		"min-length": 10,
 		"max-length": 10
