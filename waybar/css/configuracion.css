@@ -1,0 +1,9 @@
+* {
+	font-family: JetBrainsMono Nerd Font Propo;
+	font-size: 17px;
+}
+
+window.topbar {
+	background-color: @fondowaybar;
+}
+

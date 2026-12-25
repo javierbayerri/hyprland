@@ -1,0 +1,29 @@
+#pulseaudio {
+	background-color: @fondomodulo;
+	color: @textomodulo;
+	padding: 6px;
+	border-radius: 10px;
+	margin-left : 0px;
+	margin-right: 0px;
+
+ 	border-right: 1px solid @bordemodulo;
+	border-left: 1px solid @bordemodulo;
+	border-top: 1px solid @bordemodulo;
+	border-bottom: 1px solid @bordemodulo;
+}
+
+#pulseaudio:hover {
+	background-color: @fondoresaltado;
+	color: @textoresaltado;
+	padding: 6px;
+	border-radius: 10px;
+	margin-left : 0px;
+	margin-right: 0px;
+	transition: background-color 150ms ease;
+
+ 	border-right: 1px solid @bordehover;
+	border-left: 1px solid @bordehover;
+	border-top: 1px solid @bordehover;
+	border-bottom: 1px solid @bordehover;
+}
+

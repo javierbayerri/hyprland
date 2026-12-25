@@ -1,0 +1,118 @@
+#workspaces {
+	border-radius: 5px;
+	background-color: @fondomodulo;
+}
+
+#workspaces button.empty {
+	background-color: @fondomodulo;
+	padding: 1px 6px 1px 6px;
+	border-radius: 5px;
+
+	color: @textovacio;
+	text-shadow: none;
+	box-shadow: none;
+
+	margin: 0px;
+
+	border-right: 1px solid @bordeworkspace;
+	border-left: 1px solid @bordeworkspace;
+	border-top: 1px solid @bordeworkspace;
+	border-bottom: 1px solid @bordeworkspace;
+}
+
+#workspaces button.empty:hover {
+	background: @fondomodulo;
+	padding: 1px 6px 1px 6px;
+	border-radius: 5px;
+
+	color: @textovacio;
+	box-shadow: none;
+	text-shadow: none;
+
+	margin: 0px;
+
+	border-right: 1px solid @bordeworkspace;
+	border-left: 1px solid @bordeworkspace;
+	border-top: 1px solid @bordeworkspace;
+	border-bottom: 1px solid @bordeworkspace;
+}
+
+#workspaces button.ocupied,
+#workspaces button:not(.empty) {
+	background: @fondomodulo;
+	padding: 1px 6px 1px 6px;
+	border-radius: 5px;
+
+	color: @textomodulo;
+	text-shadow: none;
+	box-shadow: none;
+	font-weight: 900;
+
+	margin: 0px;
+
+	border-right: 1px solid @bordeworkspace;
+	border-left: 1px solid @bordeworkspace;
+	border-top: 1px solid @bordeworkspace;
+	border-bottom: 1px solid @bordeworkspace;
+}
+
+#workspace button.ocupied:hover {
+	background: @fondomodulo;
+	padding: 1px 6px 1px 6px;
+	border-radius: 5px;
+
+	color: @textomodulo;
+	text-shadow: none;
+	box-shadow: none;
+	font-weight: 900;
+
+	margin: 0px;
+
+
+	border-right: 1px solid @bordeworkspace;
+	border-left: 1px solid @bordeworkspace;
+	border-top: 1px solid @bordeworkspace;
+	border-bottom: 1px solid @bordeworkspace;
+}
+
+#workspaces button.active {
+	background-color: @workspaceactivo;
+	padding: 1px 6px 1px 6px;
+	border-radius: 5px;
+
+	color: @textoactivo;
+	text-shadow: none;
+	box-shadow: none;
+	font-weight: 900;
+
+	margin: 0px;
+
+	border-right: 1px solid @bordehover;
+	border-left: 1px solid @bordehover;
+	border-top: 1px solid @bordehover;
+	border-bottom: 1px solid @bordehover;
+}
+
+#workspaces button.active:hover {
+	background-color: @workspaceactivo;
+	padding: 1px 6px 1px 6px;
+	border-radius: 5px;
+
+	color: @textoactivo;
+	text-shadow: none;
+	box-shadow: none;
+	font-weight: 900;
+
+	margin:0px;
+
+	border-right: 1px solid @bordehover;
+	border-left: 1px solid @bordehover;
+	border-top: 1px solid @bordehover;
+	border-bottom: 1px solid @bordehover;
+}
+
+#workspaces button.urgent {
+	color: #eb4d4b;
+	background-color: @fondomodulo;
+}
+
