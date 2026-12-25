@@ -10,6 +10,7 @@ echo "================== CLIPBOARD =================="
     echo
     wl-paste --no-newline
     echo
+    echo
     echo "==============================================="
 
 elif echo "$types" | grep -q 'image/'; then
