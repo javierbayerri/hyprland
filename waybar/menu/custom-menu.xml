@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <object class="GtkMenu" id="menu">
+
+   <child>
+      <object class="GtkMenuItem" id="expulsar">
+        <property name="label">Expulsar</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="actualizar">
+        <property name="label">Actualizar</property>
+      </object>
+    </child>
+
+   <child>
+      <object class="GtkMenuItem" id="clipboard">
+        <property name="label">Clipboard</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="fastfetch">
+        <property name="label">Fastfetch</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="stocks">
+        <property name="label">Space X</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="wallpapers">
+        <property name="label">Wallpapers</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="archlogos">
+        <property name="label">Arch Logos</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="paisajes">
+        <property name="label">Paisajes</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="gifs">
+        <property name="label">Gifs</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="transparente">
+        <property name="label">Transparente</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="opaco">
+        <property name="label">Opaco</property>
+      </object>
+    </child>
+
+    <child>
+      <object class="GtkMenuItem" id="hyprpicker">
+        <property name="label">Hyprpicker</property>
+      </object>
+    </child>
+
+  </object>
+</interface>
+
