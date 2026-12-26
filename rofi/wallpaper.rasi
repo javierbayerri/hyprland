@@ -1,0 +1,133 @@
+
+configuration {
+    show-icons: true;
+    sort: false;
+    disable-history: true;
+}
+
+* {
+    font: "JetBrains Mono Nerd Font 10";
+    background: #1E1E2ED9;
+    background-alt: #000000;
+    foreground: #FFFFFF;
+    selected: #000000;
+    active: #212121;
+    urgent: #212121;
+    fondo: rgba(0,0,0,0.9);
+    seleccionado: #90CABB;
+}
+
+window {
+    transparency: "real";
+    location: center;
+    anchor: center;
+    fullscreen: false;
+    border: 0px;
+    border-radius: 10px;
+    background-color: @fondo;
+}
+
+mainbox {
+    enabled: true;
+    orientation: vertical;
+    children: [mode-switcher, listbox];
+    spacing: 15px;
+    padding: 20px;
+    background-color: transparent;
+}
+
+/*****----- Folder Tabs -----*****/
+mode-switcher {
+    enabled: true;
+    orientation: horizontal;
+    spacing: 10px;
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 10px;
+    background-color: @background-alt;
+    text-color: @foreground;
+    cursor: pointer;
+}
+
+button selected {
+    background-color: @seleccionado;
+    text-color: @selected;
+    border: 0px;
+}
+
+/*****----- Wallpaper List -----*****/
+listbox {
+    orientation: vertical;
+    children: [listview];
+    spacing: 0px;
+    padding: 0px;
+    background-color: transparent;
+    expand: true;
+}
+
+listview {
+    enabled: true;
+    columns: 3;
+    lines: 2;
+    cycle: true;
+    dynamic: true;
+    scrollbar: false;
+    layout: vertical;
+    fixed-height: false;
+    fixed-columns: true;
+    spacing: 20px;
+    background-color: transparent;
+    text-color: @foreground;
+    expand: true;
+}
+
+element {
+    enabled: true;
+    orientation: vertical;
+    spacing: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: transparent;
+    text-color: @foreground;
+    cursor: pointer;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element selected.normal {
+    background-color: @selected;
+    text-color: @seleccionado;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 180px;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+}
+
+element-text {
+    enabled: false;
+}
+
+inputbar {
+    enabled: false;
+}
+
+sidebar {
+    enabled: false;
+}
+
+message {
+    enabled: false;
+}
+
