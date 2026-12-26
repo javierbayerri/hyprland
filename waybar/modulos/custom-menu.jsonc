@@ -1,0 +1,23 @@
+{
+
+"custom/menu": {
+		"format": " 󰧨 ",
+		"tooltip": false,
+		"menu": "on-click",
+		"menu-file": "~/.config/waybar/menu/custom-menu.xml",
+		"menu-actions": {
+			"actualizar": "uwsm app -- kitty --hold sh -c 'sudo pacman -Syu'",
+			"fastfetch": "uwsm app -- kitty --hold sh -c 'fastfetch'",
+			"expulsar": "uwsm app -- udiskie-umount -a",
+			"clipboard": "uwsm app -- kitty --class clipboard $HOME/.config/sh/system/clipboard.sh",
+			"stocks": "uwsm app -- firefox https://finance.yahoo.com/quote/SPCX/",
+			"wallpapers": "$HOME/.config/sh/system/wallpaper-switcher.sh",
+
+			"transparente": "cd $HOME/.config/sh/system/ && ./transparencia.sh contransparencia",
+			"opaco": "cd $HOME/.config/sh/system/ && ./transparencia.sh sintransparencia",
+			"hyprpicker": "uwsm app -- kitty --class hyprpicker --hold sh -c 'hyprpicker'"
+			}
+		}
+
+}
+
