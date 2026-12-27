@@ -1,0 +1,25 @@
+.topbar .modules-left {
+	margin-left: 5px;
+	margin-top: 1px;	
+	margin-bottom: 1px;
+}
+
+.topbar .modules-center {
+	margin-top: 1px;
+	margin-bottom: 1px;
+}
+
+.topbar .modules-right {
+	margin-top: 1px;
+	margin-bottom: 1px;
+	margin-right: 5px;
+}
+
+.topbar .modules-left > widget:first-child > #workspaces {
+	margin-left: 0px;
+}
+
+.topbar .modules-right > widget:last-child > #workspaces {
+	margin-right: 0px;
+}
+

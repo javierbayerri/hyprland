@@ -1,0 +1,60 @@
+#taskbar {
+	background : transparent;
+	border-radius: 10px;
+
+	border-top: 0px solid @bordemodulo;
+	border-right: 0px solid @bordemodulo;
+	border-bottom: 0px solid @bordemodulo;
+	border-left: 0px solid @bordemodulo;
+}
+
+#taskbar button {
+	background: @fondomodulo;
+	border-radius: 10px;
+	color: @textomodulo;
+
+	margin-left: 1px;
+	margin-right: 1px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+
+	border-top: 1px solid @borderesaltado;
+	border-right: 1px solid @borderesaltado;
+	border-bottom: 1px solid @borderesaltado;
+	border-left: 1px solid @borderesaltado;
+}
+
+#taskbar button.active {
+	background: @fondoresaltado;
+	border-radius: 10px;
+	color: @textoresaltado;
+
+	border-top: 1px solid @borderesaltado;
+	border-right: 1px solid @borderesaltado;
+	border-bottom: 1px solid @borderesaltado;
+	border-left: 1px solid @borderesaltado;
+
+	margin-left: 1px;
+	margin-right: 1px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+
+#taskbar button:hover {
+	background: @fondoresaltado;
+	border-radius: 10px;
+	color: @textoresaltado;
+
+	transition: background-color 150ms ease;
+
+	border-top: 1px solid @borderesaltado;
+	border-right: 1px solid @borderesaltado;
+	border-bottom: 1px solid @borderesaltado;
+	border-left: 1px solid @borderesaltado;
+
+	margin-left: 1px;
+	margin-right: 1px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+

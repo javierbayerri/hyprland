@@ -1,0 +1,17 @@
+@define-color fondowaybar rgba(0,0,0, 1);
+@define-color fondomodulo transparent;
+@define-color fondoresaltado transparent;
+@define-color workspaceactivo transparent;
+
+@define-color textomodulo #FFFFFF;
+@define-color textoresaltado #FFFFFF;
+@define-color textoactivo #90CABB;
+@define-color textovacio #ADADAD;
+@define-color textoworkspace #FFFFFF;
+
+@define-color bordemodulo transparent;
+@define-color bordesistema transparent;
+@define-color bordeworkspace transparent;
+@define-color bordehover transparent;
+@define-color borderesaltado transparent;
+
