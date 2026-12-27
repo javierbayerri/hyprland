@@ -1,0 +1,18 @@
+{
+
+	"include": [
+		"modulos/config-topbar.jsonc",
+		"modulos/modulos-topbar.jsonc",
+		"modulos/workspaces.jsonc",
+		"modulos/custom-archivos.jsonc",
+		"modulos/custom-programas.jsonc",
+		"modulos/custom-taskbar.jsonc",
+		"modulos/clock.jsonc",
+		"modulos/custom-menu.jsonc",
+		"modulos/custom-sistema.jsonc",
+		"modulos/pulseaudio.jsonc",
+		"modulos/custom-power.jsonc"
+	]
+
+}
+
