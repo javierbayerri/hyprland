@@ -1,0 +1,34 @@
+#sistema{
+	background-color: @fondomodulo;
+	color: @textomodulo;
+	border-radius: 10px;
+	margin-left : 0px;
+	margin-right: 0px;
+
+	border-right: 1px solid @bordesistema;
+	border-left: 1px solid @bordesistema;
+	border-top: 1px solid @bordesistema;
+	border-bottom: 1px solid @bordesistema;
+}
+
+#cpu,
+#memory,
+#custom-cputemp {
+	background-color: @fondomodulo;
+	color: @textomodulo;
+	padding: 0px;
+	border-right: 1px solid @bordesistema;
+	border-radius: 10px;
+	margin-left : 0px;
+	margin-right: 0px;
+}
+
+#custom-disk {
+	background-color: @fondomodulo;
+	color: @textomodulo;
+	padding: 0px;
+	border-radius: 10px;
+	margin-left : 0px;
+	margin-right: 0px;
+}
+
