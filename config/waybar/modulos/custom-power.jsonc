@@ -1,0 +1,16 @@
+{
+
+"custom/power": {
+		"format": "  ",
+		"tooltip": false,
+		"menu": "on-click",
+		"menu-file": "~/.config/waybar/menu/power.xml",
+		"menu-actions": {
+			"lock": "pkill hyprlock || uwsm app -- hyprlock",
+			"logout": "uwsm app -- hyprshutdown --no-fork -t 'Cerrando sesión...' --post-cmd 'uwsm stop'",
+			"reboot": "uwsm app -- hyprshutdown --no-fork -t 'Reiniciando el sistema...' --post-cmd 'systemctl reboot'",
+			"shutdown": "uwsm app -- hyprshutdown --no-fork -t 'Apagando el sistema...' --post-cmd 'systemctl poweroff'"
+		}
+}
+
+}

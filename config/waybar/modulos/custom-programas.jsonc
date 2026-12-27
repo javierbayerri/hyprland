@@ -1,0 +1,9 @@
+{
+
+"custom/programas": {
+	"format": " Programas ",
+	"on-click": "pkill rofi ||  uwsm app -- rofi -show drun",
+	"tooltip": false
+}
+
+}

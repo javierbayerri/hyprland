@@ -1,0 +1,9 @@
+{
+
+"custom/archivos": {
+	"format": " Archivos ",
+	"on-click": "uwsm app -- kitty -- spf",
+	"tooltip": false
+}
+
+}

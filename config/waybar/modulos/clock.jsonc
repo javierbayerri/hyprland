@@ -1,0 +1,10 @@
+{
+
+"clock": {
+	"timezones": ["Europe/Madrid"],
+	"locale": "es_ES.UTF-8",
+	"tooltip": false,
+	"format": "  {0:L%A %d %B %Y},  {0:%H:%M} "
+}
+
+}
