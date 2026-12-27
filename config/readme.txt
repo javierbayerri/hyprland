@@ -11,6 +11,9 @@ Hyprpaper
 Hyprshot
 Hypershutdown
 Hyprlock
+Hypridle
+Hyprsunset
+Hyprpicker
 
 Fastfetch
 Btop
