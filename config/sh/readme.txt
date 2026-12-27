@@ -1,2 +1,3 @@
 This folder contains all the custom sh used in my hyprland configuration.
-The two main folders contain the sh related to wallpapers and to the waybar modules.
+The system folder contains the sh files for the clipboard and waybar modules.
+The wallpaper folder contains the sh files for the wallpaper switcher, and wallpaper related actions.
