@@ -9,7 +9,7 @@ superfile
 
 Hyprpaper
 Hyprshot
-Hypershutdown
+Hyprshutdown
 Hyprlock
 Hypridle
 Hyprsunset
