@@ -27,16 +27,24 @@ echo "=========================================="
 # ==========================================
 
 PACKAGES=(
+    # Hyprland and session
+    hyprland
+    uwsm
+
+    # Display manager
+    ly
+
+    # Desktop portals
+    xdg-desktop-portal-hyprland
+    xdg-desktop-portal-gtk
+
     # Desktop
     waybar
     rofi
     kitty
 
     # Audio
-    pipewire
-    pipewire-alsa
-    pipewire-pulse
-    wireplumber
+    rtkit
 
     # Hyprland utilities
     hyprpaper
@@ -46,6 +54,7 @@ PACKAGES=(
     hypridle
     hyprsunset
     hyprpicker
+    hyprpolkitagent
 
     # File manager
     superfile
@@ -103,6 +112,24 @@ if [[ -d "$SCRIPT_DIR/config" ]]; then
 else
     echo "Warning: config folder not found."
 fi
+
+# ==========================================
+# Enable services
+# ==========================================
+
+echo ""
+echo "Configuring services..."
+
+# User services
+systemctl --user enable hyprpolkitagent.service
+
+# Desktop portals
+systemctl --user enable xdg-desktop-portal-gtk.service
+
+# Real-time Kit
+sudo systemctl enable rtkit-daemon.service
+
+echo "Services configured."
 
 # ==========================================
 # 4. Restore custom scripts
