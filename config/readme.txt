@@ -22,6 +22,7 @@ Htop
 ttf-jetbrains-mono-nerd
 nwg-look
 gnome-themes-extra
+udiskie
 
 firefox
 thunderbird
