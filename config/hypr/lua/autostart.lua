@@ -16,6 +16,6 @@
 	hl.exec_cmd("uwsm app -- udiskie")
 	hl.exec_cmd("uwsm app -- hyprsunset")
 	hl.exec_cmd("uwsm app -- hypridle")
-	hl.exec_cmd("uwsm app -- $HOME/.config/sh/system/clipboard-notify.sh")
+	hl.exec_cmd("$HOME/.config/sh/system/clipboard-notify.sh")
  end)
 
