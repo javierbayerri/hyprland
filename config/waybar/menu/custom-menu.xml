@@ -27,12 +27,6 @@
     </child>
 
     <child>
-      <object class="GtkMenuItem" id="stocks">
-        <property name="label">Space X</property>
-      </object>
-    </child>
-
-    <child>
       <object class="GtkMenuItem" id="wallpapers">
         <property name="label">Wallpapers</property>
       </object>
