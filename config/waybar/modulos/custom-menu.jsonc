@@ -10,7 +10,6 @@
 			"fastfetch": "uwsm app -- kitty --class fastfetch --hold sh -c 'fastfetch'",
 			"expulsar": "uwsm app -- udiskie-umount -a",
 			"clipboard": "uwsm app -- kitty --class clipboard $HOME/.config/sh/system/clipboard.sh",
-			"stocks": "uwsm app -- firefox https://finance.yahoo.com/quote/SPCX/",
 			"wallpapers": "$HOME/.config/sh/wallpapers/wallpaper-switcher.sh",
 			"transparente": "cd $HOME/.config/sh/system/ && ./transparencia.sh contransparencia",
 			"opaco": "cd $HOME/.config/sh/system/ && ./transparencia.sh sintransparencia",
