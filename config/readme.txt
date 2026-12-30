@@ -1,6 +1,9 @@
 This is a list of the packages i used on my hyprland config, the repo uses this packages.
 If you want to use different packages change the config files as needed.
 
+ly
+uwsm
+
 Waybar
 Rofi
 Kitty
