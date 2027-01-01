@@ -124,14 +124,9 @@ echo "Configuring services..."
 sudo systemctl enable ly@tty2.service
 sudo systemctl disable getty@tty2.service
 
-# Desktop portals
-systemctl --user enable xdg-desktop-portal-gtk.service
-
-# Real-time Kit
-sudo systemctl enable rtkit-daemon.service
-
 # Hyprland Polkit Agent
 systemctl --user enable hyprpolkitagent.service
+systemctl --user start hyprpolkitagent.service
 
 echo "Services configured."
 
